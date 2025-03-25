@@ -9,6 +9,10 @@ const routes = [
     {
         path: '/book-info',
         component: () => import("@/pages/BookInfoPage.vue") // "@/" bilan yozish yaxshiroq
+    },
+    {
+        path: '/login',
+        component: () => import("@/pages/LoginPage.vue")
     }
 ]
 
