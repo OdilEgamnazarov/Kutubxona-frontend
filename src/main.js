@@ -1,6 +1,6 @@
-import { createApp } from 'vue';
-import App from './App.vue';
-import router from "./plugins/router"
+import { createApp } from 'vue'
+import App from './App.vue'
+import router from "@/plugins/router";
 import store from "@/plugins/vuex/store";
 
 createApp(App)

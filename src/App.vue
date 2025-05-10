@@ -1,24 +1,14 @@
 <template>
-    <!-- container begins -->
     <div class="container-fluid">
-
         <HeaderRow/>
-
-        <!-- main row begins -->
-        <div class="row mt-4">
-
+        <div class="row mt-3">
             <CategoriesCol/>
-
-            <!-- content begins -->
-            <div class="col-12 col-md-10 mt-4 mt-md-0">
+            <div class="col-12 col-md-8 col-xl-9">
                 <router-view/>
             </div>
-            <!-- content ends -->
         </div>
-        <!-- main row ends -->
-        <FooterRow/>
+        <FooterRow foo="Astracode online library project"/>
     </div>
-    <!-- container ends -->
 </template>
 
 <script>
@@ -28,12 +18,11 @@ import CategoriesCol from "@/components/CategoriesCol.vue";
 import FooterRow from "@/components/FooterRow.vue";
 
 export default {
-  name: 'App',
-  components: {
-      FooterRow, CategoriesCol, HeaderRow
-  }
+    name: 'App',
+    components: {FooterRow, CategoriesCol, HeaderRow}
 }
 </script>
 
 <style>
+
 </style>

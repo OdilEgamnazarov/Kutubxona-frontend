@@ -8,17 +8,19 @@ const routes = [
     },
     {
         path: '/book-info',
-        component: () => import("@/pages/BookInfoPage.vue") // "@/" bilan yozish yaxshiroq
+        component: () => import("@/pages/BookInfoPage.vue")
     },
     {
         path: '/login',
-        component: () => import("@/pages/LoginPage.vue")
-    }
+        component: ()  => import("@/pages/LoginPage.vue")
+    },
+    {
+        path: '/registration',
+        component: ()  => import("@/pages/RegistrationPage.vue")
+    },
 ]
 
-const router = createRouter({
+export default createRouter({
     history: createWebHistory(),
     routes
 })
-
-export default router;

@@ -28,7 +28,7 @@ export default {
 
 <template>
     <form class="col-6" @submit.prevent="auth">
-        {{form.email}}
+
         <div class="mb-3">
             <label for="exampleInputEmail1" class="form-label">Login</label>
             <input
@@ -41,9 +41,17 @@ export default {
         </div>
         <div class="mb-3">
             <label for="exampleInputPassword1" class="form-label">Password</label>
-            <input type="password" class="form-control" id="exampleInputPassword1" v-model="form.password">
+            <input
+                type="password"
+                class="form-control"
+                id="exampleInputPassword1"
+                v-model="form.password"
+            >
         </div>
-        <button type="submit" class="btn btn-primary">Submit</button>
+        <button type="submit" class="btn btn-primary me-2">Login</button>
+        <router-link to="/registration">
+            <button type="submit" class="btn btn-success">Go to registration</button>
+        </router-link>
     </form>
 </template>
 
