@@ -1,7 +1,7 @@
 <template>
     <div class="container-fluid">
         <HeaderRow/>
-        <div class="row mt-3">
+        <div class="row mt-4">
             <CategoriesCol/>
             <div class="col-12 col-md-8 col-xl-9">
                 <router-view/>

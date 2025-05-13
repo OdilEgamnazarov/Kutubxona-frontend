@@ -39,7 +39,7 @@ export default {
                         console.log('Book received')
                         console.log(response)
 
-                        let book = {
+                        let books = {
                             id: response.data.id,
                             name: response.data.name,
                             description: response.data.description,
@@ -47,7 +47,7 @@ export default {
                             category: response.data.category
                         }
 
-                        context.commit('updateBook', book)
+                        context.commit('updateBook', books)
                         resolve()
                     })
                     .catch(() => {

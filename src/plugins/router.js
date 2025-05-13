@@ -7,7 +7,11 @@ const routes = [
         component: HomePage
     },
     {
-        path: '/book-info',
+        path: '/categories/:id',
+        component: HomePage
+    },
+    {
+        path: '/book-info/:bookId/',
         component: () => import("@/pages/BookInfoPage.vue")
     },
     {
